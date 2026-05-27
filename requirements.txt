@@ -1,0 +1,27 @@
+# VoiceForge - Speech-to-Text & Text-to-Speech Platform
+# Core AI/ML
+faster-whisper>=1.1.0
+kokoro>=0.9.4
+silero-vad>=5.1
+torch>=2.0.0
+torchaudio>=2.0.0
+
+# Audio Processing
+sounddevice>=0.5.0
+soundfile>=0.12.0
+numpy>=1.24.0
+
+# Backend Server
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+websockets>=13.0
+python-multipart>=0.0.9
+aiofiles>=24.1.0
+
+# CLI Tool
+pynput>=1.7.6
+colorama>=0.4.6
+click>=8.1.0
+
+# Utilities
+python-dotenv>=1.0.0
